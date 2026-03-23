@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LuxeNest Realty – Find Your Dream Property</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ─── NAVBAR ─────────────────────────────────────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-building-columns"></i></span>
+        <span class="logo-text">LuxeNest<span class="logo-accent"> Realty</span></span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#properties">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#inquiry" class="btn-nav">Book Visit</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ─── HERO ──────────────────────────────────────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1800&q=80" alt="Luxury property" class="hero-img" loading="eager"/>
+    </div>
+    <div class="hero-content">
+      <p class="hero-tag">India's Most Trusted Property Experts</p>
+      <h1 class="hero-title">Find Your<br/><em>Dream Property</em><br/>Today</h1>
+      <p class="hero-sub">Premium homes. Verified listings. Unbeatable prices across India.</p>
+      <div class="search-bar">
+        <div class="search-field">
+          <i class="fa-solid fa-location-dot"></i>
+          <select>
+            <option value="">Select Location</option>
+            <option>Mumbai</option>
+            <option>Delhi NCR</option>
+            <option>Bangalore</option>
+            <option>Hyderabad</option>
+            <option>Pune</option>
+            <option>Chennai</option>
+            <option>Ahmedabad</option>
+          </select>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fa-solid fa-home"></i>
+          <select>
+            <option value="">Property Type</option>
+            <option>Apartment</option>
+            <option>Villa</option>
+            <option>Plot</option>
+            <option>Commercial</option>
+            <option>Penthouse</option>
+          </select>
+        </div>
+        <div class="search-divider"></div>
+        <div class="search-field">
+          <i class="fa-solid fa-indian-rupee-sign"></i>
+          <select>
+            <option value="">Budget</option>
+            <option>Under ₹50L</option>
+            <option>₹50L – ₹1Cr</option>
+            <option>₹1Cr – ₹3Cr</option>
+            <option>₹3Cr – ₹5Cr</option>
+            <option>Above ₹5Cr</option>
+          </select>
+        </div>
+        <button class="btn-search"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>2,400+</strong><span>Properties Listed</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><strong>1,800+</strong><span>Happy Clients</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><strong>15+</strong><span>Years Experience</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll"><i class="fa-solid fa-chevron-down"></i></div>
+  </section>
+
+  <!-- ─── WHY CHOOSE US ─────────────────────────────────── -->
+  <section class="why" id="services">
+    <div class="container">
+      <div class="section-label">Our Advantages</div>
+      <h2 class="section-title">Why Choose <em>LuxeNest?</em></h2>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>100% Verified Listings</h3>
+          <p>Every property undergoes strict legal and physical verification before listing. Zero fraud, zero hassle.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-tags"></i></div>
+          <h3>Best Price Guarantee</h3>
+          <p>We negotiate directly with builders and owners to bring you the most competitive rates in the market.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Expert Guidance</h3>
+          <p>Our certified real estate advisors guide you through every step — from search to registration.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Day or night, our team is available to answer your questions and schedule site visits instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FEATURED PROPERTIES ───────────────────────────── -->
+  <section class="properties" id="properties">
+    <div class="container">
+      <div class="section-label">Hand-Picked</div>
+      <h2 class="section-title">Featured <em>Properties</em></h2>
+      <div class="filter-tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="apartment">Apartments</button>
+        <button class="tab" data-filter="villa">Villas</button>
+        <button class="tab" data-filter="plot">Plots</button>
+        <button class="tab" data-filter="commercial">Commercial</button>
+      </div>
+      <div class="prop-grid" id="propGrid">
+
+        <div class="prop-card" data-type="villa">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?w=600&q=80" alt="Villa" loading="lazy"/>
+            <span class="prop-badge">Featured</span>
+            <span class="prop-type">Villa</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹3.8 Cr</div>
+            <h3 class="prop-name">Serene Hilltop Villa</h3>
+            <p class="prop-loc"><i class="fa-solid fa-location-dot"></i> Lonavala, Pune</p>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 4 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 3,200 sqft</span>
+              <span><i class="fa-solid fa-car"></i> 2 Parking</span>
+            </div>
+            <a href="#inquiry" class="btn-prop">View Details</a>
+          </div>
+        </div>
+
+        <div class="prop-card" data-type="apartment">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80" alt="Apartment" loading="lazy"/>
+            <span class="prop-badge new">New</span>
+            <span class="prop-type">Apartment</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹1.2 Cr</div>
+            <h3 class="prop-name">Sky Garden Residences</h3>
+            <p class="prop-loc"><i class="fa-solid fa-location-dot"></i> Bandra West, Mumbai</p>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 3 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 1,850 sqft</span>
+              <span><i class="fa-solid fa-car"></i> 1 Parking</span>
+            </div>
+            <a href="#inquiry" class="btn-prop">View Details</a>
+          </div>
+        </div>
+
+        <div class="prop-card" data-type="apartment">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Luxury home" loading="lazy"/>
+            <span class="prop-badge hot">Hot Deal</span>
+            <span class="prop-type">Penthouse</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹6.5 Cr</div>
+            <h3 class="prop-name">The Horizon Penthouse</h3>
+            <p class="prop-loc"><i class="fa-solid fa-location-dot"></i> Whitefield, Bangalore</p>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 5 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 5,100 sqft</span>
+              <span><i class="fa-solid fa-car"></i> 3 Parking</span>
+            </div>
+            <a href="#inquiry" class="btn-prop">View Details</a>
+          </div>
+        </div>
+
+        <div class="prop-card" data-type="plot">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Plot" loading="lazy"/>
+            <span class="prop-type">Plot</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹85 L</div>
+            <h3 class="prop-name">Green Valley Plots</h3>
+            <p class="prop-loc"><i class="fa-solid fa-location-dot"></i> Sarjapur, Bangalore</p>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 1,200 sqyd</span>
+              <span><i class="fa-solid fa-road"></i> Corner Plot</span>
+              <span><i class="fa-solid fa-droplet"></i> BWSSB</span>
+            </div>
+            <a href="#inquiry" class="btn-prop">View Details</a>
+          </div>
+        </div>
+
+        <div class="prop-card" data-type="villa">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=80" alt="Modern Villa" loading="lazy"/>
+            <span class="prop-badge">Premium</span>
+            <span class="prop-type">Villa</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹2.4 Cr</div>
+            <h3 class="prop-name">Palm Grove Villas</h3>
+            <p class="prop-loc"><i class="fa-solid fa-location-dot"></i> Gachibowli, Hyderabad</p>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-bed"></i> 3 BHK</span>
+              <span><i class="fa-solid fa-vector-square"></i> 2,600 sqft</span>
+              <span><i class="fa-solid fa-swimming-pool"></i> Pool</span>
+            </div>
+            <a href="#inquiry" class="btn-prop">View Details</a>
+          </div>
+        </div>
+
+        <div class="prop-card" data-type="commercial">
+          <div class="prop-img-wrap">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Commercial" loading="lazy"/>
+            <span class="prop-type">Commercial</span>
+          </div>
+          <div class="prop-body">
+            <div class="prop-price">₹4.1 Cr</div>
+            <h3 class="prop-name">Prime Office Space</h3>
+            <p class="prop-loc"><i class="fa-solid fa-location-dot"></i> Connaught Place, Delhi</p>
+            <div class="prop-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 2,800 sqft</span>
+              <span><i class="fa-solid fa-elevator"></i> High Rise</span>
+              <span><i class="fa-solid fa-car"></i> Basement</span>
+            </div>
+            <a href="#inquiry" class="btn-prop">View Details</a>
+          </div>
+        </div>
+
+      </div>
+      <div class="center-btn">
+        <a href="#inquiry" class="btn-outline">Explore All Properties <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CATEGORIES ────────────────────────────────────── -->
+  <section class="categories">
+    <div class="container">
+      <div class="section-label">Browse By Type</div>
+      <h2 class="section-title">Property <em>Categories</em></h2>
+      <div class="cat-grid">
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=500&q=80" alt="Apartments" loading="lazy"/>
+          <div class="cat-overlay">
+            <i class="fa-solid fa-building"></i>
+            <h3>Apartments</h3>
+            <p>320+ listings</p>
+          </div>
+        </div>
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=500&q=80" alt="Villas" loading="lazy"/>
+          <div class="cat-overlay">
+            <i class="fa-solid fa-house-chimney"></i>
+            <h3>Villas</h3>
+            <p>180+ listings</p>
+          </div>
+        </div>
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=500&q=80" alt="Commercial" loading="lazy"/>
+          <div class="cat-overlay">
+            <i class="fa-solid fa-store"></i>
+            <h3>Commercial</h3>
+            <p>95+ listings</p>
+          </div>
+        </div>
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=500&q=80" alt="Plots" loading="lazy"/>
+          <div class="cat-overlay">
+            <i class="fa-solid fa-land-mine-on"></i>
+            <h3>Plots</h3>
+            <p>210+ listings</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─────────────────────────────────────────── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-imgs">
+          <img class="about-img-main" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=700&q=80" alt="Luxury home interior" loading="lazy"/>
+          <img class="about-img-sub" src="https://images.unsplash.com/photo-1554995207-c18c203602cb?w=400&q=80" alt="Team" loading="lazy"/>
+          <div class="about-badge-float">
+            <strong>15+</strong>
+            <span>Years of<br/>Excellence</span>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-label">Our Story</div>
+          <h2 class="section-title">Trusted Realty,<br/><em>Real Results.</em></h2>
+          <p>Since 2009, LuxeNest Realty has helped thousands of families and investors find premium properties across India. We believe in transparent dealings, honest pricing, and life-changing investments.</p>
+          <p>From a first 1BHK purchase to a landmark commercial space — we've been there for every milestone. Our team of 80+ certified advisors spans 12 major Indian cities.</p>
+          <div class="about-stats">
+            <div class="a-stat"><strong>₹2,400 Cr+</strong><span>Properties Sold</span></div>
+            <div class="a-stat"><strong>1,800+</strong><span>Happy Families</span></div>
+            <div class="a-stat"><strong>12</strong><span>Cities Covered</span></div>
+          </div>
+          <a href="#inquiry" class="btn-primary">Talk to an Expert <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ──────────────────────────────────── -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-label">Client Love</div>
+      <h2 class="section-title">What Our <em>Clients Say</em></h2>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"LuxeNest helped us find our dream villa in Pune in under 3 weeks. The team was professional, responsive, and genuinely cared about our requirements. 100% recommend!"</p>
+          <div class="testi-author">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Rahul Sharma"/>
+            <div>
+              <strong>Rahul Sharma</strong>
+              <span>Purchased Villa, Pune</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"As a first-time buyer, I was nervous. The advisor at LuxeNest walked me through every legal detail and found me a perfect 3BHK in Bandra. Best decision ever."</p>
+          <div class="testi-author">
+            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Priya Mehta"/>
+            <div>
+              <strong>Priya Mehta</strong>
+              <span>Purchased Apartment, Mumbai</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+          <p>"We invested in 3 plots in Bangalore through LuxeNest. The ROI in 2 years has been exceptional. Their market analysis is spot on. Truly a professional agency."</p>
+          <div class="testi-author">
+            <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="Ankit Joshi"/>
+            <div>
+              <strong>Ankit Joshi</strong>
+              <span>Plot Investor, Bangalore</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── INQUIRY FORM ───────────────────────────────────── -->
+  <section class="inquiry" id="inquiry">
+    <div class="container">
+      <div class="inquiry-grid">
+        <div class="inquiry-info">
+          <div class="section-label">Get In Touch</div>
+          <h2 class="section-title">Book a Free<br/><em>Consultation</em></h2>
+          <p>Our property experts are ready to help you. Fill the form or reach us directly — no obligations, completely free.</p>
+          <ul class="inq-list">
+            <li><i class="fa-solid fa-check"></i> Free site visit arrangement</li>
+            <li><i class="fa-solid fa-check"></i> Legal document check</li>
+            <li><i class="fa-solid fa-check"></i> Home loan assistance</li>
+            <li><i class="fa-solid fa-check"></i> Price negotiation support</li>
+          </ul>
+          <a class="btn-whatsapp" href="https://wa.me/919999999999?text=Hi%20LuxeNest%2C%20I%20am%20interested%20in%20a%20property." target="_blank">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+        <div class="inquiry-form-wrap">
+          <form class="inquiry-form" id="inquiryForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="Rahul Sharma" required/>
+              </div>
+              <div class="form-group">
+                <label>Phone Number</label>
+                <input type="tel" placeholder="+91 98765 43210" required/>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="rahul@email.com" required/>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Property Interest</label>
+                <select required>
+                  <option value="">Select type</option>
+                  <option>Apartment</option>
+                  <option>Villa</option>
+                  <option>Plot</option>
+                  <option>Commercial</option>
+                  <option>Penthouse</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Budget Range</label>
+                <select>
+                  <option value="">Select budget</option>
+                  <option>Under ₹50L</option>
+                  <option>₹50L – ₹1Cr</option>
+                  <option>₹1Cr – ₹3Cr</option>
+                  <option>Above ₹3Cr</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="4" placeholder="Tell us about your requirements — location, size, purpose…"></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Enquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ───────────────────────────────────────── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">Find Us</div>
+      <h2 class="section-title">Our <em>Offices</em></h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <strong>Head Office – Mumbai</strong>
+              <span>12th Floor, Bandra Kurla Complex, Mumbai – 400051</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Call Us</strong>
+              <span>+91 99999 99999 &nbsp;|&nbsp; +91 88888 88888</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email</strong>
+              <span>hello@luxenestrealty.in</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="c-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <strong>Working Hours</strong>
+              <span>Mon – Sat: 9:00 AM – 7:00 PM</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.045348539734!2d72.85679!3d19.0596!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c8866a456c9f%3A0x4d6b0b5c3e2e2f74!2sBandra%20Kurla%20Complex%2C%20Mumbai!5e0!3m2!1sen!2sin!4v1700000000000"
+            allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="LuxeNest Office Location">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo logo-light">
+            <span class="logo-icon"><i class="fa-solid fa-building-columns"></i></span>
+            <span class="logo-text">LuxeNest<span class="logo-accent"> Realty</span></span>
+          </a>
+          <p>India's most trusted premium real estate agency. Helping families find their perfect home since 2009.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#properties">Properties</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Property Types</h4>
+          <ul>
+            <li><a href="#">Apartments</a></li>
+            <li><a href="#">Villas</a></li>
+            <li><a href="#">Plots</a></li>
+            <li><a href="#">Commercial</a></li>
+            <li><a href="#">Penthouses</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Cities We Serve</h4>
+          <ul>
+            <li><a href="#">Mumbai</a></li>
+            <li><a href="#">Bangalore</a></li>
+            <li><a href="#">Delhi NCR</a></li>
+            <li><a href="#">Hyderabad</a></li>
+            <li><a href="#">Pune</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 LuxeNest Realty. All rights reserved.</span>
+        <span>Crafted with <i class="fa-solid fa-heart"></i> for premium buyers</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── FLOATING WHATSAPP ─────────────────────────────── -->
+  <a href="https://wa.me/919999999999?text=Hi%20LuxeNest%2C%20I%20am%20interested%20in%20a%20property." class="float-whatsapp" target="_blank" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-tooltip">Chat with us!</span>
+  </a>
+
+  <!-- ─── STICKY MOBILE CTA ─────────────────────────────── -->
+  <div class="mobile-sticky-cta">
+    <a href="tel:+919999999999" class="btn-call"><i class="fa-solid fa-phone"></i> Call Now</a>
+    <a href="#inquiry" class="btn-primary">Book Free Visit</a>
+  </div>
+
+  <!-- ─── SUCCESS TOAST ─────────────────────────────────── -->
+  <div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <span>Enquiry submitted! We'll contact you within 24 hours.</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
